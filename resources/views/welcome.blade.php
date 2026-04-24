@@ -29,6 +29,7 @@
                         <a href="#home" class="transition hover:text-[#f47b3f]">Home</a>
                         <a href="#about" class="transition hover:text-[#f47b3f]">About</a>
                         <a href="#products" class="transition hover:text-[#f47b3f]">Products</a>
+                        <a href="#team" class="transition hover:text-[#f47b3f]">Team</a>
                         <a href="#pricing" class="transition hover:text-[#f47b3f]">Pricing</a>
                         <a href="#contact" class="transition hover:text-[#f47b3f]">Contact</a>
                     </div>
@@ -58,6 +59,7 @@
                         <a href="#home" class="rounded-2xl px-3 py-2 hover:bg-[#eef8ff]">Home</a>
                         <a href="#about" class="rounded-2xl px-3 py-2 hover:bg-[#eef8ff]">About</a>
                         <a href="#products" class="rounded-2xl px-3 py-2 hover:bg-[#eef8ff]">Products</a>
+                        <a href="#team" class="rounded-2xl px-3 py-2 hover:bg-[#eef8ff]">Team</a>
                         <a href="#pricing" class="rounded-2xl px-3 py-2 hover:bg-[#eef8ff]">Pricing</a>
                         <a href="#contact" class="rounded-2xl px-3 py-2 hover:bg-[#eef8ff]">Contact</a>
                         <a href="{{ route('register') }}" class="mt-2 rounded-full bg-[#243047] px-4 py-3 text-center font-bold text-white">Sign Up</a>
@@ -279,6 +281,54 @@
                     </div>
                 </section>
 
+                <section id="team" class="bg-[#fff8ed] px-5 py-20 sm:px-6 lg:px-8">
+                    <div class="mx-auto max-w-7xl">
+                        <div class="mx-auto max-w-2xl text-center">
+                            <p class="text-sm font-extrabold uppercase text-[#f47b3f]">Our Team</p>
+                            <h2 class="mt-4 text-3xl font-extrabold leading-tight text-[#243047] sm:text-4xl">
+                                The people behind ClassCart POS.
+                            </h2>
+                            <p class="mt-4 leading-7 text-[#596579]">
+                                A focused team building a clean, practical school supplies POS experience.
+                            </p>
+                        </div>
+
+                        <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                            <article class="rounded-[1.75rem] bg-white p-6 text-center shadow-sm ring-1 ring-[#ebedf0]">
+                                <div class="mx-auto flex size-20 items-center justify-center rounded-[1.5rem] bg-[#dff2ff] text-2xl font-extrabold text-[#243047]">
+                                    EV
+                                </div>
+                                <h3 class="mt-5 text-lg font-extrabold text-[#243047]">Erika O. Villaruel</h3>
+                                <p class="mt-2 rounded-full bg-[#fff0df] px-4 py-2 text-sm font-bold text-[#db743d]">Lead Developer</p>
+                            </article>
+
+                            <article class="rounded-[1.75rem] bg-white p-6 text-center shadow-sm ring-1 ring-[#ebedf0]">
+                                <div class="mx-auto flex size-20 items-center justify-center rounded-[1.5rem] bg-[#fff0df] text-2xl font-extrabold text-[#243047]">
+                                    AS
+                                </div>
+                                <h3 class="mt-5 text-lg font-extrabold text-[#243047]">Alfred G. Supida</h3>
+                                <p class="mt-2 rounded-full bg-[#eef8ff] px-4 py-2 text-sm font-bold text-[#2687c9]">UI/UX Designer</p>
+                            </article>
+
+                            <article class="rounded-[1.75rem] bg-white p-6 text-center shadow-sm ring-1 ring-[#ebedf0]">
+                                <div class="mx-auto flex size-20 items-center justify-center rounded-[1.5rem] bg-[#dff7e5] text-2xl font-extrabold text-[#243047]">
+                                    KA
+                                </div>
+                                <h3 class="mt-5 text-lg font-extrabold text-[#243047]">Katherine Joyce F. Alfonso</h3>
+                                <p class="mt-2 rounded-full bg-[#dff7e5] px-4 py-2 text-sm font-bold text-[#378750]">Database Administrator</p>
+                            </article>
+
+                            <article class="rounded-[1.75rem] bg-white p-6 text-center shadow-sm ring-1 ring-[#ebedf0]">
+                                <div class="mx-auto flex size-20 items-center justify-center rounded-[1.5rem] bg-[#ffe6ef] text-2xl font-extrabold text-[#243047]">
+                                    JA
+                                </div>
+                                <h3 class="mt-5 text-lg font-extrabold text-[#243047]">Johnphil R. Arreco</h3>
+                                <p class="mt-2 rounded-full bg-[#ffe6ef] px-4 py-2 text-sm font-bold text-[#d8476b]">Database Administrator</p>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+
                 <section id="pricing" class="bg-[#fff8ed] px-5 py-20 sm:px-6 lg:px-8">
                     <div class="mx-auto max-w-7xl">
                         <div class="mx-auto max-w-2xl text-center">
@@ -370,6 +420,7 @@
                     <div class="flex flex-wrap gap-5 text-sm font-semibold text-white/70">
                         <a href="#about" class="hover:text-white">About</a>
                         <a href="#products" class="hover:text-white">Products</a>
+                        <a href="#team" class="hover:text-white">Team</a>
                         <a href="#pricing" class="hover:text-white">Pricing</a>
                         <a href="#contact" class="hover:text-white">Contact</a>
                     </div>
